@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'GB Project SHX';
+  src: url('./fonts/GBProjectSHX-Italic.ttf?inline') format('truetype');
+  font-style: italic;
+  font-weight: 400;
+}
+.view-letter {
+  font-family: 'GB Project SHX', sans-serif;
+  font-style: italic;
+  line-height: 1;
+}

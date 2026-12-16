@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-39 -72 78 78" fill="none" stroke="#1b2936">
+<g transform="scale(1 -1)" stroke-linejoin="round">
+<defs><clipPath id="material"><path d="M7.5 58.5H26.5V50.5H7.5ZM7.5 35.5H26.5V17.25H32.5V5H16.25V30.75H7.5Z"/></clipPath></defs>
+<g class="hatch" clip-path="url(#material)" stroke="#435e73" stroke-width="0.18"><path d="M-117 -6l78 78M-112 -6l78 78M-107 -6l78 78M-102 -6l78 78M-97 -6l78 78M-92 -6l78 78M-87 -6l78 78M-82 -6l78 78M-77 -6l78 78M-72 -6l78 78M-67 -6l78 78M-62 -6l78 78M-57 -6l78 78M-52 -6l78 78M-47 -6l78 78M-42 -6l78 78M-37 -6l78 78M-32 -6l78 78M-27 -6l78 78M-22 -6l78 78M-17 -6l78 78M-12 -6l78 78M-7 -6l78 78M-2 -6l78 78M3 -6l78 78M8 -6l78 78M13 -6l78 78M18 -6l78 78M23 -6l78 78M28 -6l78 78M33 -6l78 78M38 -6l78 78"/></g>
+<g class="axis" stroke="#576b7a" stroke-width="0.17500000000000002" stroke-dasharray="8.5 1.7000000000000002 1.4000000000000001 1.7000000000000002"><path d="M0 -4V63M-32 43H32M-21.5 -4V21M21.5 -4V21"/></g>
+<text transform="scale(1 -1)" x="0" y="-65" text-anchor="middle" font-family="GB Project SHX" font-style="italic" font-size="5.3" fill="#162431" stroke="none">C-C</text><g class="visible" stroke-width="0.375"><path d="M-32.5 0H32.5V17.25H26.5V35.5Q24.333060108555337 43 26.5 50.5V58.5H-26.5V50.5Q-24.333060108555337 43 -26.5 35.5V17.25H-32.5ZM-32.5 17.25H0M-9 0V17.25M-4.25 17.25V45.75H0M0 5H32.5M16.25 5V30.75H7.5V58.5M7.5 35.5H26.5M7.5 50.5H26.5"/></g>
+</g></svg>

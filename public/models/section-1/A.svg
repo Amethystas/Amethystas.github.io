@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -72 110 78" fill="none" stroke="#1b2936">
+<g transform="scale(1 -1)" stroke-linejoin="round">
+<g class="hidden" stroke-width=".18" stroke-dasharray="4 2"><path d="M-37.75 0V17.25M27 0V17.25M38 0V17.25M-16.25 5V58.5M16.25 5V58.5M-12.25 58.5V43A12.25 12.25 0 0 1 12.25 43V58.5"/></g>
+<g class="axis" stroke="#576b7a" stroke-width="0.17500000000000002" stroke-dasharray="8.5 1.7000000000000002 1.4000000000000001 1.7000000000000002"><path d="M0 -4V63M-15 43H15M-46.75 -4V21M32.5 -4V21"/></g>
+<text transform="scale(1 -1)" x="0" y="-65" text-anchor="middle" font-family="GB Project SHX" font-style="italic" font-size="5.3" fill="#162431" stroke="none">A</text><g class="visible" stroke-width="0.375"><path d="M-53.24471804789655 0H-19V5H19V0H43.25V17.25H-53.24471804789655ZM-43.124818840199204 0V17.25M-36.25 17.25L-33 45.75H-26.156978036462853V17.25M36.25 17.25L33 45.75H26.156978036462853V17.25M-26.5 45.75V58.5H26.5V45.75M-7.5 43a7.5 7.5 0 1 0 15.0 0a7.5 7.5 0 1 0 -15.0 0Z"/></g>
+</g></svg>

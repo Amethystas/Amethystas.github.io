@@ -1,6 +1,8 @@
 export function normalizeId(value: string): string | null {
-  const match = /^(\d{2}[ab]?)_?(\d+)$/i.exec(value.trim());
-  return match ? `${match[1].toLowerCase()}_${match[2]}` : null;
+  const id = value.trim().toLowerCase();
+  if (/^section-\d+$/.test(id)) return id;
+  const match = /^([meq]?\d{2}[ab]?)_?(\d+[a-z]?)$/.exec(id);
+  return match ? `${match[1]}_${match[2]}` : null;
 }
 
 export function readModelId(search: string, hash: string): string | null {
