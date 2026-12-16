@@ -36,6 +36,7 @@ app.innerHTML = `
   </header>
   <main aria-label="模型展示">
     <div id="canvas" hidden></div><div id="lines" aria-hidden="true"></div>
+    <div id="view-heading"></div>
     <img id="error-image" alt="" hidden>
   </main>
   <nav aria-label="视图方向"></nav>`;
@@ -51,6 +52,7 @@ const nav = document.querySelector('nav')!;
 const viewport = document.querySelector('main')!;
 const host = document.querySelector<HTMLDivElement>('#canvas')!;
 const lines = document.querySelector<HTMLDivElement>('#lines')!;
+const viewHeading = document.querySelector<HTMLDivElement>('#view-heading')!;
 const errorImage = document.querySelector<HTMLImageElement>('#error-image')!;
 const buttons = nav.getElementsByTagName('button');
 const base = new URL(import.meta.env.BASE_URL, location.href);
@@ -82,7 +84,7 @@ let scene: THREE.Scene;
 let controls: OrbitControls;
 const variants = new Map<string, Variant>();
 let active: Variant | undefined;
-let drawings = new Map<string, string>();
+let drawings = new Map<string, { svg: Document; heading: string }>();
 let modelLoading = false;
 let overlayReady = false;
 let linesDirty = true;
@@ -215,6 +217,8 @@ function configureButtons(entry: ModelEntry) {
   }
 }
 function updateButtons() {
+  const heading = currentView && !transition ? drawings.get(currentView)?.heading ?? '' : '';
+  if (viewHeading.textContent !== heading) viewHeading.textContent = heading;
   Array.from(buttons).forEach(button => {
     button.disabled = !selected || modelLoading;
     button.setAttribute('aria-pressed', String(button.dataset.view === (transition?.view ?? currentView)));
@@ -246,10 +250,11 @@ function poseMatches(view: string) {
 function showLines() {
   lines.innerHTML = '';
   lines.classList.toggle('fallback', !hasWebGL);
-  if (!selected || modelLoading || !currentView || transition || !drawings.has(currentView)) return;
+  if (!selected || modelLoading || !currentView || transition || (hasWebGL && !overlayReady)) return;
+  const drawing = drawings.get(currentView);
+  if (!drawing) return;
+  const doc = drawing.svg.cloneNode(true) as Document;
   if (!hasWebGL) {
-    const doc = new DOMParser().parseFromString(drawings.get(currentView)!, 'image/svg+xml');
-    removeRepeatedSegments(doc);
     // The exam SVGs share a model coordinate system. Don't fit each
     // individual silhouette to the viewport when switching projections.
     if (selected.paper) {
@@ -261,14 +266,11 @@ function showLines() {
     lines.innerHTML = doc.documentElement.outerHTML;
     return;
   }
-  if (!overlayReady) return;
   const scale = viewport.clientHeight / fitHeight * camera.zoom;
   const p = selected.views[currentView].projection;
   const focus = controls.target.toArray();
   const x = p[0].reduce((sum, value, i) => sum + value * focus[i], 0);
   const y = p[1].reduce((sum, value, i) => sum + value * focus[i], 0);
-  const doc = new DOMParser().parseFromString(drawings.get(currentView)!, 'image/svg+xml');
-  removeRepeatedSegments(doc);
   const view = selected.views[currentView];
   if (!view.glb) doc.querySelectorAll('.center, rect').forEach(node => node.remove());
   doc.querySelector('.hatch')?.setAttribute('stroke-width', '.95');
@@ -538,7 +540,15 @@ async function loadModel(entry: ModelEntry, sequence: number, signal: AbortSigna
     if (doc.querySelector('parsererror') || doc.documentElement.localName !== 'svg') {
       throw new Error(`${entry.id}: ${key} SVG无效`);
     }
-    return [key, text] as const;
+    removeRepeatedSegments(doc);
+    // The exporter appends the view name after the model-space arrow labels.
+    // Keep the latter attached to their cutting planes and direction arrows.
+    const last = Array.from(doc.querySelectorAll('text')).at(-1);
+    const name = last?.textContent?.trim() ?? '';
+    const direction = view.label?.includes('向') ? view.label.match(/[A-Z]/)?.[0] : undefined;
+    const heading = /^([A-Z0-9]+)-\1$/.test(name) || name === direction ? name : '';
+    if (heading) last?.remove();
+    return [key, { svg: doc, heading }] as const;
   }));
   if (sequence !== loadSequence) return;
   drawings = new Map(svgResults);

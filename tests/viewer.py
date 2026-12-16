@@ -140,6 +140,7 @@ def check_examples(page, url, webgl=True):
                 page.wait_for_selector("#lines .hidden", state="attached")
                 assert page.locator("#lines .axis").count() == 1
                 assert page.locator("#lines .hatch").count() == 0
+                assert page.locator("#view-heading").text_content() == ("A" if key == "A" else "")
                 if key == "top":
                     check_marks(page, 4, webgl)
                     assert page.locator("#lines text").all_text_contents() == ["A", "B", "B", "C", "C"]
@@ -152,7 +153,10 @@ def check_examples(page, url, webgl=True):
             if key == "front-half":
                 check_marks(page, 2, webgl)
             texts = page.locator("#lines text")
-            assert texts.all_text_contents() == (["A", "A"] if key == "front-half" else [key])
+            assert texts.all_text_contents() == (["A", "A"] if key == "front-half" else [])
+            heading = page.locator("#view-heading")
+            assert heading.text_content() == ("" if key == "front-half" else key)
+            fixed = heading.bounding_box()
             assert texts.evaluate_all("els => els.every(e => getComputedStyle(e).fontFamily.includes('GB Project SHX'))")
             if not webgl:
                 continue
@@ -162,6 +166,7 @@ def check_examples(page, url, webgl=True):
             page.mouse.move(260, 297, steps=4)
             page.mouse.up()
             page.wait_for_selector("#lines svg", state="detached")
+            assert heading.bounding_box() == fixed
             assert view.get_attribute("aria-pressed") == "true"
             view.click()
             page.wait_for_selector("#lines .hatch", state="attached")
@@ -180,6 +185,7 @@ def check_examples(page, url, webgl=True):
                 page.mouse.up(button="right")
                 page.wait_for_function("""x => document.querySelector('#lines .visible')
                     ?.getBoundingClientRect().x > x + 5""", arg=start)
+            assert heading.bounding_box() == fixed
             page.mouse.wheel(0, 160)
             page.wait_for_selector("#lines .visible", state="attached")
         if model == "section-1":
@@ -192,6 +198,31 @@ def check_examples(page, url, webgl=True):
     page.go_back()
     page.wait_for_selector('[data-view="B-B"]:enabled')
     assert not errors, errors
+
+
+def check_heading(page, url):
+    page.goto(url + "?id=m24a5&view=slice-1")
+    page.wait_for_selector("#lines .hatch", state="attached")
+    page.evaluate("document.fonts.ready")
+    heading = page.locator("#view-heading")
+    assert heading.text_content() == "D-D"
+    assert page.locator("#lines text").count() == 0
+    rect = heading.bounding_box()
+    main = page.locator("main").bounding_box()
+    assert abs(rect["x"] + rect["width"]/2 - main["x"] - main["width"]/2) < 1
+    assert rect["height"] >= 32 and 0 < rect["y"] - main["y"] <= 24
+    if os.getenv("SAVE_PREVIEW"):
+        page.screenshot(path=ROOT / "预览/m24a5slice-1.png")
+    width = page.locator("#lines .visible").bounding_box()["width"]
+    page.mouse.move(350, 300)
+    page.mouse.wheel(0, -360)
+    page.wait_for_function("""w => document.querySelector('#lines .visible')
+        ?.getBoundingClientRect().width > w * 1.1""", arg=width)
+    assert heading.bounding_box() == rect
+    page.click('[data-view="front"]')
+    page.wait_for_selector("#lines text", state="attached")
+    assert heading.is_hidden()
+    assert page.locator("#lines text").all_text_contents() == ["D", "D"]
 
 
 def check_legacy(page, url):
@@ -225,6 +256,8 @@ if __name__ == "__main__":
         print("Desktop sections, swap order, font, rotation, zoom, switching and history passed")
         check_legacy(desktop, base)
         print("Legacy question links and four orientations passed")
+        check_heading(desktop, base)
+        print("Fixed D-D heading and moving cutting-plane letters passed")
         desktop.close()
         mobile = browser.new_page(viewport={"width": 390, "height": 844}, has_touch=True)
         check_examples(mobile, (ROOT / "preview.html").as_uri() + "?id=section-1")
