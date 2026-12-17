@@ -3873,11 +3873,11 @@
       "paper": "2025-2026学年第二学期《工程制图》",
       "question": 4,
       "title": "第4题 · 螺纹连接改错",
-      "note": "连接件与盲孔按题图长度，断开处截短，未给出的块体厚度取与高度相同。内孔小径 0.85D、钻尖120°，圆柱包络代替螺旋牙。",
+      "note": "连接件与盲孔按题图长度，断开处截短，未给出的块体厚度取与高度相同。内孔小径 0.85D、钻尖120°，旋合段内外牙相配。 未注螺距按比例示意。",
       "page": 4,
       "glb": "models/e25b_4/model.glb",
       "edges": "models/e25b_4/model.json",
-      "version": "6a577f69c6f3acdd",
+      "version": "5ec4bcf02859b28a",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -3959,7 +3959,6 @@
           ],
           "url": "models/e25b_4/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/e25b_4/cut-front.glb",
           "edges": "models/e25b_4/cut-front.json"
@@ -4608,11 +4607,11 @@
       "paper": "2025-2026学年第一学期《机械制图》",
       "question": 5,
       "title": "第5题 · 读轴零件图，并回答问题",
-      "note": "按标注恢复全长 160 mm；退刀槽按宽 2、径向深 0.5，键槽按题干宽 6、深 3.5。M8 用图示小径约 6 的光孔表示，钻尖轴向长约 2，不刻牙。A-A 距右端约 10。",
+      "note": "按标注恢复全长 160 mm；退刀槽按宽 2、径向深 0.5，键槽按题干宽 6、深 3.5。M8 取图示小径约 6，钻尖轴向长约 2。A-A 距右端约 10。",
       "page": 7,
       "glb": "models/m25a_5/model.glb",
       "edges": "models/m25a_5/model.json",
-      "version": "371e120bb2097207",
+      "version": "c44be37d33eee47a",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -5180,11 +5179,11 @@
       "paper": "2024-2025学年第二学期《机械制图》",
       "question": 5,
       "title": "第5题 · 螺纹连接改错",
-      "note": "按改正图建盲孔与杆端，旋合段取公称包络，未旋合段小径为 0.85D，钻尖 120°。不建牙形，螺纹终止线不作实体台阶。母件深度示意，断裂处截平。",
+      "note": "按改正图建盲孔与杆端，旋合段内外牙相配，未旋合段小径为 0.85D，钻尖 120°。螺纹终止线不作实体台阶。母件深度示意，断裂处截平。 未注螺距按比例示意。",
       "page": 11,
       "glb": "models/m24b_5/model.glb",
       "edges": "models/m24b_5/model.json",
-      "version": "e148cf3474701631",
+      "version": "436a7305f12f6109",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -5266,7 +5265,6 @@
           ],
           "url": "models/m24b_5/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m24b_5/cut-front.glb",
           "edges": "models/m24b_5/cut-front.json"
@@ -5718,7 +5716,7 @@
       "page": 14,
       "glb": "models/m24a_4/model.glb",
       "edges": "models/m24a_4/model.json",
-      "version": "26cf0bdac418f548",
+      "version": "1dae0cc7c11a6bd8",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -5880,11 +5878,11 @@
       "paper": "2024-2025学年第一学期《机械制图》",
       "question": 5,
       "title": "第5题 · 支架 D-D 断面与读图",
-      "note": "HT150 支架，单位 mm。D-D 过左安装孔，俯剖平面过筒轴。M20 用图示 Φ16 小径包络，退刀槽 Φ22×4；按 9、4、9 定肋位，肋顶与 Φ30 外筒相切，铸造圆角取 R2，未注过渡简化。",
+      "note": "HT150 支架，单位 mm。D-D 过左安装孔，俯剖平面过筒轴。M20 取图示小径 Φ16，退刀槽 Φ22×4；按 9、4、9 定肋位，肋顶与 Φ30 外筒相切，铸造圆角取 R2，未注过渡简化。",
       "page": 15,
       "glb": "models/m24a_5/model.glb",
       "edges": "models/m24a_5/model.json",
-      "version": "8eceb36b50471dd6",
+      "version": "d4b7ae739e0f1070",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -6522,12 +6520,12 @@
       "paper": "2023-2024学年第二学期《工程制图》",
       "question": 6,
       "title": "第6题 · 螺纹画法与标注",
-      "note": "2023–24 第二学期六（1）：M20 螺杆公称包络，螺纹长40，倒角C2，断开处按题图取至46。螺纹收尾和小径在试卷中规定画法表示，不在实体上开槽。",
+      "note": "2023–24 第二学期六（1）：M20 螺杆，螺纹长40，倒角C2，断开处按题图取至46。螺纹收尾和小径在试卷中规定画法表示，旋转可看牙形。",
       "page": 18,
       "part": "（1）外螺纹螺杆",
       "glb": "models/e23b_6/model.glb",
       "edges": "models/e23b_6/model.json",
-      "version": "566db26d88274b39",
+      "version": "f3bd31e268777142",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -6613,12 +6611,12 @@
       "paper": "2023-2024学年第二学期《工程制图》",
       "question": 6,
       "title": "第6题 · 螺纹画法与标注",
-      "note": "2023–24 第二学期六（2）：M20 内螺纹，以图示底孔直径 50/3 代替螺纹，螺纹孔深35，钻孔圆柱段深45，钻尖顶角120°，断开端按题图估计。",
+      "note": "2023–24 第二学期六（2）：M20 内螺纹，图示底孔直径 50/3，螺纹孔深35，钻孔圆柱段深45，钻尖顶角120°，断开端按题图估计。",
       "page": 18,
       "part": "（2）内螺纹圆柱体",
       "glb": "models/e23b_6b/model.glb",
       "edges": "models/e23b_6b/model.json",
-      "version": "82ed45bafc97c297",
+      "version": "767b59d443e90fad",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -6700,7 +6698,6 @@
           ],
           "url": "models/e23b_6b/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/e23b_6b/cut-front.glb",
           "edges": "models/e23b_6b/cut-front.json"
@@ -6949,11 +6946,11 @@
       "paper": "2023-2024学年第一学期《机械制图》",
       "question": 2,
       "title": "第2题 · 分析螺栓连接画法的错误，在右侧画出正确的螺栓连接图",
-      "note": "螺栓连接改错，右侧正解与前 11 套校验 60 的连接同构。取螺杆半径 23、板孔半径 28，六棱柱外接半径 48，主视棱距轴 24；螺纹用光柱包络，按题图比例。",
+      "note": "螺栓连接改错，右侧正解与前 11 套校验 60 的连接同构。取螺杆半径 23、板孔半径 28，六棱柱外接半径 48，主视棱距轴 24；螺纹按示意螺距绘制，按题图比例。 未注螺距按比例示意。",
       "page": 20,
       "glb": "models/m23a_2/model.glb",
       "edges": "models/m23a_2/model.json",
-      "version": "6789c5d531243822",
+      "version": "fa34b89cc554fa1a",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -7035,7 +7032,6 @@
           ],
           "url": "models/m23a_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m23a_2/cut-front.glb",
           "edges": "models/m23a_2/cut-front.json"
@@ -7342,11 +7338,11 @@
       "paper": "2023-2024学年第一学期《机械制图》",
       "question": 5,
       "title": "第5题 · 看懂支架零件图，画出 A-A 剖视图，回答下列问题",
-      "note": "f10 五：支架。A-A 在轴线下 20 mm，M16 按小径 13.6 包络，沉孔深按局部剖取 2。铸造过渡按 R2 近似，肋上端按题图小圆弧。",
+      "note": "f10 五：支架。A-A 在轴线下 20 mm，M16 取小径 13.6，沉孔深按局部剖取 2。铸造过渡按 R2 近似，肋上端按题图小圆弧。",
       "page": 22,
       "glb": "models/m23a_5/model.glb",
       "edges": "models/m23a_5/model.json",
-      "version": "0fc7685b20601fc3",
+      "version": "fcdfb9f45ab9cbce",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -8407,11 +8403,11 @@
       "paper": "2022-2023学年第一学期《机械制图》",
       "question": 2,
       "title": "第2题 · 分析螺栓连接画法",
-      "note": "机二，螺栓连接，取右侧答图比例单位，五件。紧固件按公称包络，不刻螺旋牙；板的波浪省略处平截。垫圈内孔按板通孔估取。",
+      "note": "机二，螺栓连接，取右侧答图比例单位，五件。紧固件按题图比例；板的波浪省略处平截。垫圈内孔按板通孔估取。 未注螺距按比例示意。",
       "page": 28,
       "glb": "models/m22a_2/model.glb",
       "edges": "models/m22a_2/model.json",
-      "version": "8bef2eac3eb2e170",
+      "version": "e3cdeb744f56f23c",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -8493,7 +8489,6 @@
           ],
           "url": "models/m22a_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m22a_2/cut-front.glb",
           "edges": "models/m22a_2/cut-front.json"
@@ -8688,11 +8683,11 @@
       "paper": "2022-2023学年第一学期《机械制图》",
       "question": 4,
       "title": "第4题 · 根据表中所给的表面结构代号，在视图中进行标注",
-      "note": "机四。以三个⌀10孔定图距2.2格/mm，其余按图估测。筒外R35格，肋顶在(21,28)严格相切。内螺纹取小径包络，钻尖120°；保留主要圆角，肋根侧缘过渡简化。",
+      "note": "机四。以三个⌀10孔定图距2.2格/mm，其余按图估测。筒外R35格，肋顶在(21,28)严格相切。按图示小径估算内螺纹规格，钻尖120°；保留主要圆角，肋根侧缘过渡简化。 未注螺距按比例示意。",
       "page": 30,
       "glb": "models/m22a_4/model.glb",
       "edges": "models/m22a_4/model.json",
-      "version": "a03d242f6cfad73c",
+      "version": "6f7c1dff4c18d9bd",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -8774,7 +8769,6 @@
           ],
           "url": "models/m22a_4/cut-top.svg",
           "description": "Z = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m22a_4/cut-top.glb",
           "edges": "models/m22a_4/cut-top.json"
@@ -8795,7 +8789,6 @@
           ],
           "url": "models/m22a_4/cut-front.svg",
           "description": "Y = 33.1818",
-          "section": false,
           "kind": "custom",
           "glb": "models/m22a_4/cut-front.glb",
           "edges": "models/m22a_4/cut-front.json"
@@ -8820,11 +8813,11 @@
       "paper": "2022-2023学年第一学期《机械制图》",
       "question": 5,
       "title": "第5题 · 阀体俯视外形与读图",
-      "note": "机五。以标注为准，左排孔 X=11、排距69，侧孔⌀12，退刀槽4×⌀17。M15、M17 以图示小径13、15代替；锪平深度估取1.5，底板四角R3。两筒相接处、筒根及底板上缘铸造圆角取 R2。",
+      "note": "机五。以标注为准，左排孔 X=11、排距69，侧孔⌀12，退刀槽4×⌀17。M15、M17 取图示小径 13、15；锪平深度估取1.5，底板四角R3。两筒相接处、筒根及底板上缘铸造圆角取 R2。 未注螺距按比例示意。",
       "page": 30,
       "glb": "models/m22a_5/model.glb",
       "edges": "models/m22a_5/model.json",
-      "version": "73989fdbc932fee9",
+      "version": "ecc8ee6230c22cde",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -9061,11 +9054,11 @@
       "paper": "2022-2023学年第一学期《工程图学》",
       "question": 2,
       "title": "第2题 · 分析螺纹连接画法的错误，在右侧画出正确的双头螺柱连接图",
-      "note": "图学二，双头螺柱连接，按右侧主视比例单位。螺柱按主视半径24、旋入48；俯视画成23。螺纹用包络，空余内螺纹按小径，钻尖120°。板断开处平截，垫圈孔按板孔。",
+      "note": "图学二，双头螺柱连接，按右侧主视比例单位。螺柱按主视半径24、旋入48；俯视画成23。空余内螺纹按小径，钻尖120°。板断开处平截，垫圈孔按板孔。 未注螺距按比例示意。",
       "page": 33,
       "glb": "models/q22a_2/model.glb",
       "edges": "models/q22a_2/model.json",
-      "version": "442e2d7b7d7f262c",
+      "version": "a52be4ec9f9b43d0",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -9147,7 +9140,6 @@
           ],
           "url": "models/q22a_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/q22a_2/cut-front.glb",
           "edges": "models/q22a_2/cut-front.json"
@@ -9172,11 +9164,11 @@
       "paper": "2022-2023学年第一学期《工程图学》",
       "question": 3,
       "title": "第3题 · 轴的移出断面与尺寸标注",
-      "note": "图学三，M16-6f取大径包络，左端轴孔⌀4深13；键槽起点48，断面向右看。右端⌀6深20与X122径向⌀6贯通，钻尖120°。另给贯通孔轴向剖以核对断面内保留的后缘。",
+      "note": "图学三，M16-6f 外螺纹长 20，螺距 2，左端轴孔⌀4深13；键槽起点48，断面向右看。右端⌀6深20与X122径向⌀6贯通，钻尖120°。另给贯通孔轴向剖以核对断面内保留的后缘。",
       "page": 34,
       "glb": "models/q22a_3/model.glb",
       "edges": "models/q22a_3/model.json",
-      "version": "2cde8470858847c6",
+      "version": "9a1eca9849b65f25",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -9453,11 +9445,11 @@
       "paper": "2022-2023学年第一学期《工程图学》",
       "question": 5,
       "title": "第5题 · 阀体 A-A 剖视与读图",
-      "note": "图学五。D 向看 52 方形法兰，A-A 从 X=14 向 +X 看，保留整个右段。M17 按图示小径15，铸造圆角按 R2；法兰上缘按 D 向高度26。",
+      "note": "图学五。D 向看 52 方形法兰，A-A 从 X=14 向 +X 看，保留整个右段。M17 按图示小径15，铸造圆角按 R2；法兰上缘按 D 向高度26。 未注螺距按比例示意。",
       "page": 35,
       "glb": "models/q22a_5/model.glb",
       "edges": "models/q22a_5/model.json",
-      "version": "16fa7d84033362b4",
+      "version": "2408163ce61d4b23",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -9539,7 +9531,6 @@
           ],
           "url": "models/q22a_5/cut-left.svg",
           "description": "X = 14",
-          "section": false,
           "kind": "full",
           "glb": "models/q22a_5/cut-left.glb",
           "edges": "models/q22a_5/cut-left.json"
@@ -9560,7 +9551,6 @@
           ],
           "url": "models/q22a_5/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/q22a_5/cut-front.glb",
           "edges": "models/q22a_5/cut-front.json"
@@ -9581,7 +9571,6 @@
           ],
           "url": "models/q22a_5/cut-top.svg",
           "description": "Z = 18",
-          "section": false,
           "kind": "custom",
           "glb": "models/q22a_5/cut-top.glb",
           "edges": "models/q22a_5/cut-top.json"
@@ -9921,11 +9910,11 @@
       "paper": "2021-2022学年第二学期《机械制图》",
       "question": 2,
       "title": "第2题 · 分析螺栓连接画法的错误，在右侧画出正确的螺栓连接图",
-      "note": "按右侧正解装配。螺纹用大径光柱代替，垫圈内半径假定 25，板断开处截平。正六边形外接半径 48，主视内棱距轴 24（原解取 23）。纵向剖切保留完整紧固件。",
+      "note": "按右侧正解装配。螺纹按示意螺距绘制，垫圈内半径假定 25，板断开处截平。正六边形外接半径 48，主视内棱距轴 24（原解取 23）。纵向剖切保留完整紧固件。 未注螺距按比例示意。",
       "page": 38,
       "glb": "models/m21b_2/model.glb",
       "edges": "models/m21b_2/model.json",
-      "version": "6789c5d531243822",
+      "version": "fa34b89cc554fa1a",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -10007,7 +9996,6 @@
           ],
           "url": "models/m21b_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m21b_2/cut-front.glb",
           "edges": "models/m21b_2/cut-front.json"
@@ -10036,7 +10024,7 @@
       "page": 39,
       "glb": "models/m21b_4/model.glb",
       "edges": "models/m21b_4/model.json",
-      "version": "2614b06c32bf2157",
+      "version": "db2d2809f0d17161",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -11207,11 +11195,11 @@
       "paper": "2020-2021学年第二学期《工程制图》",
       "question": 2,
       "title": "第二题 · 支架零件图与尺寸标注",
-      "note": "2020—2021 第二学期支架，单位 mm。按原图 50、39、34 和 4×⌀22 复原盲孔退刀槽。肋顶斜面与 ⌀30 外圆柱相切；内螺纹按底孔表示，铸造圆角仅保留主要外缘。",
+      "note": "2020—2021 第二学期支架，单位 mm。按原图 50、39、34 和 4×⌀22 复原盲孔退刀槽。肋顶斜面与 ⌀30 外圆柱相切；内螺纹按图示底孔切牙，铸造圆角仅保留主要外缘。 未注螺距按比例示意。",
       "page": 43,
       "glb": "models/e20b_2/model.glb",
       "edges": "models/e20b_2/model.json",
-      "version": "01369b0851811a46",
+      "version": "c45e8494843518e9",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -11293,7 +11281,6 @@
           ],
           "url": "models/e20b_2/cut-top.svg",
           "description": "Z = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/e20b_2/cut-top.glb",
           "edges": "models/e20b_2/cut-top.json"
@@ -11314,7 +11301,6 @@
           ],
           "url": "models/e20b_2/cut-front.svg",
           "description": "Y = 32",
-          "section": false,
           "kind": "custom",
           "glb": "models/e20b_2/cut-front.glb",
           "edges": "models/e20b_2/cut-front.json"
@@ -11928,11 +11914,11 @@
       "paper": "2020-2021学年第一学期《机械制图》",
       "question": 3,
       "title": "第三题 · 补画螺栓连接三视图",
-      "note": "2021.01 机三。螺栓、螺母、垫圈和两块连接板，长度按图，波浪断开处取直端面。用公称圆柱表示螺纹包络，不刻牙；剖视中紧固件按规定画法另行表达。",
+      "note": "2021.01 机三。螺栓、螺母、垫圈和两块连接板，长度按图，波浪断开处取直端面。旋合段内外牙相配；剖视中紧固件按规定画法另行表达。 未注螺距按比例示意。",
       "page": 46,
       "glb": "models/m20a_3/model.glb",
       "edges": "models/m20a_3/model.json",
-      "version": "3a7c4ec86501e81c",
+      "version": "a9f0c558ecd158a5",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -12014,7 +12000,6 @@
           ],
           "url": "models/m20a_3/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m20a_3/cut-front.glb",
           "edges": "models/m20a_3/cut-front.json"
@@ -12043,7 +12028,7 @@
       "page": 48,
       "glb": "models/m20a_5/model.glb",
       "edges": "models/m20a_5/model.json",
-      "version": "835de0c98a0898dd",
+      "version": "631c1cc77c054516",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -12141,7 +12126,6 @@
           ],
           "url": "models/m20a_5/cut-left.svg",
           "description": "X = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m20a_5/cut-left.glb",
           "edges": "models/m20a_5/cut-left.json"
@@ -12162,7 +12146,6 @@
           ],
           "url": "models/m20a_5/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m20a_5/cut-front.glb",
           "edges": "models/m20a_5/cut-front.json"
@@ -12298,11 +12281,11 @@
       "paper": "2019年《机械制图》",
       "question": 2,
       "title": "第二题 · 螺栓连接画法改错",
-      "note": "2019 机二。以 d=20 等比还原螺栓连接的简化画法，螺栓、螺母、平垫圈、两块板共五件。螺纹配合取公称直径接触包络，不刻牙。板的断开边按图截取。",
+      "note": "2019 机二。以 d=20 等比还原螺栓连接的简化画法，螺栓、螺母、平垫圈、两块板共五件。旋合段内外牙相配。板的断开边按图截取。 未注螺距按比例示意。",
       "page": 51,
       "glb": "models/m19_2/model.glb",
       "edges": "models/m19_2/model.json",
-      "version": "b2c79d541f8143ba",
+      "version": "180830d2b8032fd0",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -12384,7 +12367,6 @@
           ],
           "url": "models/m19_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m19_2/cut-front.glb",
           "edges": "models/m19_2/cut-front.json"
@@ -12409,11 +12391,11 @@
       "paper": "2019年《机械制图》",
       "question": 3,
       "title": "第三题 · 轴零件尺寸标注",
-      "note": "2019 机三。按总长138和给定键槽定尺，M16×1取公称圆柱。两槽、右端倒角按原图估读；右键槽朝前、左键槽朝上。",
+      "note": "2019 机三。按总长138和给定键槽定尺，M16×1。两槽、右端倒角按原图估读；右键槽朝前、左键槽朝上。",
       "page": 52,
       "glb": "models/m19_3/model.glb",
       "edges": "models/m19_3/model.json",
-      "version": "108915d527e5b7e6",
+      "version": "88dd37e0e21192f2",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -12820,11 +12802,11 @@
       "paper": "2019年《机械制图》",
       "question": 6,
       "title": "第六题 · 泵体零件图",
-      "note": "2019 机六，泵体。主轴 Y，前端 Y=0。⌀100 内腔和 M5 孔心比 ⌀14 主轴孔高 3 mm。A-A 的上段过 Y=27，下段过 Y=30；另附阶梯剖，转折高度按图估取，B-B 另取 Z=23。底板按标注 2+12，颈宽、铸造圆角和钻尖按图估计。螺孔按底孔包络表示，不刻牙。",
+      "note": "2019 机六，泵体。主轴 Y，前端 Y=0。⌀100 内腔和 M5 孔心比 ⌀14 主轴孔高 3 mm。A-A 的上段过 Y=27，下段过 Y=30；另附阶梯剖，转折高度按图估取，B-B 另取 Z=23。底板按标注 2+12，颈宽、铸造圆角和钻尖按图估计。螺孔按底孔切牙。",
       "page": 53,
       "glb": "models/m19_6/model.glb",
       "edges": "models/m19_6/model.json",
-      "version": "3601c4b10cb45349",
+      "version": "49e45fbf024b9fa9",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -12906,7 +12888,6 @@
           ],
           "url": "models/m19_6/cut-left.svg",
           "description": "X = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m19_6/cut-left.glb",
           "edges": "models/m19_6/cut-left.json"
@@ -12927,7 +12908,6 @@
           ],
           "url": "models/m19_6/cut-top.svg",
           "description": "Z = 23",
-          "section": false,
           "kind": "full",
           "glb": "models/m19_6/cut-top.glb",
           "edges": "models/m19_6/cut-top.json"
@@ -12948,7 +12928,6 @@
           ],
           "url": "models/m19_6/offset.svg",
           "description": "Y = 27、Y = 30",
-          "section": false,
           "kind": "offset",
           "glb": "models/m19_6/offset.glb",
           "edges": "models/m19_6/offset.json"
@@ -12973,11 +12952,11 @@
       "paper": "2019年《机械制图》",
       "question": 7,
       "title": "第七题 · 阀体接头拆画（作答页）",
-      "note": "2019 机七，件5阀体接头，mm。通道按装配主剖及 Φ20、入口 C2，非按 5B 缩小的两圆。法兰取 5B 的 65 方、R9、47 方孔距。M40×2 用大径包络，螺纹小径及终止线按规定画法另标。",
+      "note": "2019 机七，件5阀体接头，mm。通道按装配主剖及 Φ20、入口 C2，非按 5B 缩小的两圆。法兰取 5B 的 65 方、R9、47 方孔距。M40×2，螺纹小径及终止线按规定画法另标。",
       "page": 55,
       "glb": "models/m19_7/model.glb",
       "edges": "models/m19_7/model.json",
-      "version": "48b7a453425b5862",
+      "version": "62a48e3992e8c920",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -13059,7 +13038,6 @@
           ],
           "url": "models/m19_7/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m19_7/cut-front.glb",
           "edges": "models/m19_7/cut-front.json"
@@ -13444,11 +13422,11 @@
       "paper": "2017-2018学年第一学期《工程制图》",
       "question": 5,
       "title": "第五题 · 螺杆和螺纹孔的画法与尺寸标注",
-      "note": "2018 电五。两件分开放置，mm。M20 按规定画法核验包络，外螺纹取大径，内螺纹取图示小径 0.85D，不造环齿；40、35 为标注的螺纹长度，钻孔深 45 不含钻尖。",
+      "note": "2018 电五。两件分开放置，mm。M20 外螺纹与内螺纹同螺距，内螺纹取图示小径 0.85D。40、35 为标注的螺纹长度，钻孔深 45 不含钻尖。",
       "page": 57,
       "glb": "models/e17a_5/model.glb",
       "edges": "models/e17a_5/model.json",
-      "version": "e197418d1fbb3b7d",
+      "version": "3754bea7fcffb60e",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -13530,7 +13508,6 @@
           ],
           "url": "models/e17a_5/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/e17a_5/cut-front.glb",
           "edges": "models/e17a_5/cut-front.json"
@@ -13691,7 +13668,7 @@
       "page": 58,
       "glb": "models/e17a_7/model.glb",
       "edges": "models/e17a_7/model.json",
-      "version": "1d48e35cabc6e2bc",
+      "version": "3142f2fbb4f5b2ba",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -13969,11 +13946,11 @@
       "paper": "2017-2018学年第一学期《机械制图》",
       "question": 2,
       "title": "第二题 · 螺钉连接画法改错",
-      "note": "2018 机二。按改正图的比例重建两板和开槽沉头螺钉，截断边界取直。旋合区用公称包络，未旋合处保留底孔及钻尖。槽按俯视 45° 放置，主视规定画法不等于几何剖切。",
+      "note": "2018 机二。按改正图的比例重建两板和开槽沉头螺钉，截断边界取直。旋合段内外牙相配，未旋合处保留底孔及钻尖。槽按俯视 45° 放置，主视规定画法不等于几何剖切。 未注螺距按比例示意。",
       "page": 59,
       "glb": "models/m17a_2/model.glb",
       "edges": "models/m17a_2/model.json",
-      "version": "9339e05d52f42d31",
+      "version": "e8d91b5593eded50",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -14055,7 +14032,6 @@
           ],
           "url": "models/m17a_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m17a_2/cut-front.glb",
           "edges": "models/m17a_2/cut-front.json"
@@ -14230,11 +14206,11 @@
       "paper": "2017-2018学年第一学期《机械制图》",
       "question": 5,
       "title": "第五题 · 传动箱与 A-A 剖视图",
-      "note": "2018 机五。传动箱，mm；A-A 箭头向左，保留 X≤0。原图端视开口宽47、孔距52与俯视外宽44、筒径48冲突，依俯视及 A-A 取开口36、孔距40。螺纹取底孔，未注小圆角与孔深简化。",
+      "note": "2018 机五。传动箱，mm；A-A 箭头向左，保留 X≤0。原图端视开口宽47、孔距52与俯视外宽44、筒径48冲突，依俯视及 A-A 取开口36、孔距40。螺孔按图示底孔切牙，未注小圆角与孔深简化。",
       "page": 61,
       "glb": "models/m17a_5/model.glb",
       "edges": "models/m17a_5/model.json",
-      "version": "d1186936006a7c72",
+      "version": "9032c0f1244f42c8",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -14316,7 +14292,6 @@
           ],
           "url": "models/m17a_5/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m17a_5/cut-front.glb",
           "edges": "models/m17a_5/cut-front.json"
@@ -14337,7 +14312,6 @@
           ],
           "url": "models/m17a_5/cut-right.svg",
           "description": "X = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m17a_5/cut-right.glb",
           "edges": "models/m17a_5/cut-right.json"
@@ -14358,7 +14332,6 @@
           ],
           "url": "models/m17a_5/cut-top.svg",
           "description": "Z = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m17a_5/cut-top.glb",
           "edges": "models/m17a_5/cut-top.json"
@@ -15359,11 +15332,11 @@
       "paper": "2016-2017学年第二学期《机械制图》",
       "question": 2,
       "title": "第二题 · 螺纹旋合画法改错",
-      "note": "2017 机二，上为通孔、下为盲孔。按剖视示意尺寸，旋合段用公称包络代替牙形，未旋入部分保留内螺纹小径；螺纹符号与终止线另绘。",
+      "note": "2017 机二，上为通孔、下为盲孔。按剖视示意尺寸，旋合段内外牙相配，未旋入部分保留内螺纹小径；螺纹符号与终止线另绘。 未注螺距按比例示意。",
       "page": 65,
       "glb": "models/m16b_2/model.glb",
       "edges": "models/m16b_2/model.json",
-      "version": "7fa9ca4bca548075",
+      "version": "64c932d12137300f",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -15445,7 +15418,6 @@
           ],
           "url": "models/m16b_2/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m16b_2/cut-front.glb",
           "edges": "models/m16b_2/cut-front.json"
@@ -15602,11 +15574,11 @@
       "paper": "2016-2017学年第二学期《机械制图》",
       "question": 4,
       "title": "第四题 · 轴零件尺寸标注",
-      "note": "2017 机四，X 沿轴，左端面为零。按取整尺寸建模；M8×1-7H 按攻丝底孔表示，不建螺旋牙，孔深16、螺纹深12。",
+      "note": "2017 机四，X 沿轴，左端面为零。按取整尺寸建模；M8×1-7H 按底孔切牙，孔深16、螺纹深12。",
       "page": 66,
       "glb": "models/m16b_4/model.glb",
       "edges": "models/m16b_4/model.json",
-      "version": "063de9dae8f85b3e",
+      "version": "34ed3a61adafa078",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -15688,7 +15660,6 @@
           ],
           "url": "models/m16b_4/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m16b_4/cut-front.glb",
           "edges": "models/m16b_4/cut-front.json"
@@ -18866,7 +18837,7 @@
       "question": 6,
       "title": "第六题 · 支座尺寸标注",
       "note": "2013 电六：实尺 mm，底板前沿 Y=0，后沿 Y=28。",
-      "page": 80,
+      "page": 79,
       "glb": "models/e12b_6/model.glb",
       "edges": "models/e12b_6/model.json",
       "version": "ebd3a86589b8dd96",
@@ -18956,7 +18927,7 @@
       "question": 7,
       "title": "第七题 · 截面 1、2 处的移出断面图",
       "note": "2013 电七：交叉孔与深 4 mm 键槽。原图 2.73 px/mm，坐标以截面一为零。",
-      "page": 80,
+      "page": 79,
       "glb": "models/e12b_7/model.glb",
       "edges": "models/e12b_7/model.json",
       "version": "b2919febf696c2e9",
@@ -19086,7 +19057,7 @@
       "question": 1,
       "title": "第一题 · 由主视图和左视图画俯视图",
       "note": "2013.01 电一：台阶斜切体。无尺寸，以重绘图单位建模，斜面各折点按同一斜率求交。",
-      "page": 81,
+      "page": 80,
       "glb": "models/e12a_1/model.glb",
       "edges": "models/e12a_1/model.json",
       "version": "c0c798539ff23e01",
@@ -19176,7 +19147,7 @@
       "question": 2,
       "title": "第二题 · 带球面的开槽零件俯视图",
       "note": "2013.01 电二：球头开槽套。无尺寸，按重绘图单位，球心在右端面；前半壁槽开至内孔。",
-      "page": 81,
+      "page": 80,
       "glb": "models/e12a_2/model.glb",
       "edges": "models/e12a_2/model.json",
       "version": "9fb74a9f8c9100db",
@@ -19266,7 +19237,7 @@
       "question": 3,
       "title": "第三题 · 由俯视图和左视图画主视图",
       "note": "2013.01 电三：半圆筒、球端和竖向空心凸台。无尺寸，按重绘图单位；右端平面取小半圆孔与球面相交处。",
-      "page": 81,
+      "page": 80,
       "glb": "models/e12a_3/model.glb",
       "edges": "models/e12a_3/model.json",
       "version": "75786a340d31f1db",
@@ -19356,7 +19327,7 @@
       "question": 4,
       "title": "第四题 · 由主视图和俯视图画左视图",
       "note": "2013.01 电四：斜座。无尺寸，采用重绘图单位；后圆耳、半圆槽、前端扩槽依次止于距后端30.5、56.5、78处。",
-      "page": 82,
+      "page": 81,
       "glb": "models/e12a_4/model.glb",
       "edges": "models/e12a_4/model.json",
       "version": "85b10c1e10fafbc1",
@@ -19446,7 +19417,7 @@
       "question": 5,
       "title": "第五题 · B-B 半剖主视图与 C-C 全剖左视图",
       "note": "2013.01 电五：带肋支座。无尺寸，按重绘图单位；C-C 为全剖。题图B-B采用半剖，纵肋不剖，左孔局部剖。",
-      "page": 82,
+      "page": 81,
       "glb": "models/e12a_5/model.glb",
       "edges": "models/e12a_5/model.json",
       "version": "0f1a186f1a170518",
@@ -19577,12 +19548,12 @@
       "paper": "2012-2013学年第一学期《机械制图》",
       "question": 6,
       "title": "第六题 · 销孔与键槽移出断面、外螺纹及轴的尺寸标注（48学时）",
-      "note": "48 学时：三孔法兰有削平面，轴上双向正交销孔。螺纹以公称外圆表示。键槽 25×8，深 4。单位 mm。",
-      "page": 84,
+      "note": "48 学时：三孔法兰有削平面，轴上双向正交销孔。左端 M16 外螺纹。键槽 25×8，深 4。单位 mm。",
+      "page": 83,
       "part": "48 学时 · 交叉销孔轴",
       "glb": "models/m12a_6/model.glb",
       "edges": "models/m12a_6/model.json",
-      "version": "ec118ab4e0c98cbf",
+      "version": "96776e0828697680",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -19729,7 +19700,7 @@
       "question": 6,
       "title": "第六题 · 销孔与键槽移出断面及轴的尺寸标注（32学时）",
       "note": "32 学时：完整圆法兰四孔，单向销孔，光轴。键槽 25×8，深 4。单位 mm。",
-      "page": 83,
+      "page": 82,
       "part": "32 学时 · 单销孔轴",
       "glb": "models/e12a_6/model.glb",
       "edges": "models/e12a_6/model.json",
@@ -19860,7 +19831,7 @@
       "question": 1,
       "title": "第一题 · 表面结构要求标注",
       "note": "2012 机一：叉形连杆（mm）。R18、⌀16、⌀5按题面；中心距66、叉厚12、杆厚8、肋宽7、右座高22、C1及过渡圆角均按图估取。肋根小圆角简化。销孔仅穿后壁，纵剖保留后半体。",
-      "page": 84,
+      "page": 83,
       "glb": "models/m12a_1/model.glb",
       "edges": "models/m12a_1/model.json",
       "version": "74742f83f4e06bea",
@@ -19971,7 +19942,7 @@
       "question": 2,
       "title": "第二题 · 公差带与配合尺寸",
       "note": "2012 机二：轴与带肩套（mm），按基本尺寸⌀22、⌀36同轴放置，不叠加极限偏差。轴左侧只取断裂线以内，轴肩、退刀槽、倒角及未注长度按图估取；壳体仅给局部断裂轮廓，未补造。",
-      "page": 84,
+      "page": 83,
       "glb": "models/m12a_2/model.glb",
       "edges": "models/m12a_2/model.json",
       "version": "847f319b42d175c3",
@@ -20081,11 +20052,11 @@
       "paper": "2012-2013学年第一学期《机械制图》",
       "question": 3,
       "title": "第三题 · 轴的移出断面与尺寸标注",
-      "note": "2012 机三：阶梯轴。两移出断面分别在 X=31、116；M30 按大径包络，未注轴向长度按图量取（mm）。",
-      "page": 85,
+      "note": "2012 机三：阶梯轴。两移出断面分别在 X=31、116；M30 外螺纹，未注轴向长度按图量取（mm）。",
+      "page": 84,
       "glb": "models/m12a_3/model.glb",
       "edges": "models/m12a_3/model.json",
-      "version": "92e58ac0b0123c83",
+      "version": "d59f03cc7c5f0fa8",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -20211,11 +20182,11 @@
       "paper": "2012-2013学年第一学期《机械制图》",
       "question": 4,
       "title": "第四题 · 读箱体零件图",
-      "note": "2012 机四：箱体（mm）。图注轴线到底面38与侧凸台下缘35+34/2、外筒半径41矛盾；按投影及侧凸台相切取52，不改题图。底口32×60，端壁各7；内拱按⌀68，后内凸台按⌀22、高2，后孔内端斜面按图估取。底座与筒体外连接等小圆角简化为交棱，其余铸造过渡取R2，螺孔用底孔代替，未画钻尖。A-A 全剖取 X=54，另设左视局部剖。",
-      "page": 86,
+      "note": "2012 机四：箱体（mm）。图注轴线到底面38与侧凸台下缘35+34/2、外筒半径41矛盾；按投影及侧凸台相切取52，不改题图。底口32×60，端壁各7；内拱按⌀68，后内凸台按⌀22、高2，后孔内端斜面按图估取。底座与筒体外连接等小圆角简化为交棱，其余铸造过渡取R2，两组 M6 和底面 M4 螺孔，未画钻尖。A-A 全剖取 X=54，另设左视局部剖。",
+      "page": 85,
       "glb": "models/m12a_4/model.glb",
       "edges": "models/m12a_4/model.json",
-      "version": "d8874be695d2e03d",
+      "version": "04b0bce790359934",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -20313,7 +20284,6 @@
           ],
           "url": "models/m12a_4/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "full",
           "glb": "models/m12a_4/cut-front.glb",
           "edges": "models/m12a_4/cut-front.json"
@@ -20334,7 +20304,6 @@
           ],
           "url": "models/m12a_4/cut-left.svg",
           "description": "X = 54",
-          "section": false,
           "kind": "full",
           "glb": "models/m12a_4/cut-left.glb",
           "edges": "models/m12a_4/cut-left.json"
@@ -20355,7 +20324,6 @@
           ],
           "url": "models/m12a_4/cut-left_local.svg",
           "description": "X = 25",
-          "section": false,
           "kind": "custom",
           "glb": "models/m12a_4/cut-left_local.glb",
           "edges": "models/m12a_4/cut-left_local.json"
@@ -20380,11 +20348,11 @@
       "paper": "2012-2013学年第一学期《机械制图》",
       "question": 5,
       "title": "第五题 · 柱塞泵泵体拆画（作答页）",
-      "note": "2012 机五：柱塞泵件5泵体（mm）。以左端轴心为原点，未标铸造轮廓、退刀槽和锪平深度按装配图估取，螺纹用底孔表示，横肋根部小圆角简化。",
-      "page": 88,
+      "note": "2012 机五：柱塞泵件5泵体（mm）。以左端轴心为原点，未标铸造轮廓、退刀槽和锪平深度按装配图估取，M10 与 G1/2 按底孔切牙，横肋根部小圆角简化。",
+      "page": 87,
       "glb": "models/m12a_5/model.glb",
       "edges": "models/m12a_5/model.json",
-      "version": "35bd25b11c4c5203",
+      "version": "18046a53a43cd67a",
       "views": {
         "iso": {
           "label": "轴测图",
@@ -20466,7 +20434,6 @@
           ],
           "url": "models/m12a_5/cut-front.svg",
           "description": "Y = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m12a_5/cut-front.glb",
           "edges": "models/m12a_5/cut-front.json"
@@ -20487,7 +20454,6 @@
           ],
           "url": "models/m12a_5/cut-left.svg",
           "description": "X = 10",
-          "section": false,
           "kind": "custom",
           "glb": "models/m12a_5/cut-left.glb",
           "edges": "models/m12a_5/cut-left.json"
@@ -20508,7 +20474,6 @@
           ],
           "url": "models/m12a_5/cut-top.svg",
           "description": "Z = 0",
-          "section": false,
           "kind": "custom",
           "glb": "models/m12a_5/cut-top.glb",
           "edges": "models/m12a_5/cut-top.json"

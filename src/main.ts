@@ -164,7 +164,6 @@ function showQuestion(entry?: ModelEntry) {
   link?.setAttribute('aria-current', 'page');
   paper.textContent = entry ? paperName(entry) : '';
   title.textContent = link?.textContent ?? '';
-  document.title = entry ? `${paper.textContent} · ${title.textContent}` : '三维模型';
   note.textContent = entry?.note?.trim() ?? '';
   info.hidden = !note.textContent;
   info.open = picker.open = false;
@@ -275,6 +274,7 @@ function showLines() {
   const view = selected.views[currentView];
   if (!view.glb) doc.querySelectorAll('rect').forEach(node => node.remove());
   doc.querySelector('.hatch')?.setAttribute('stroke-width', '.95');
+  doc.querySelector('.thread')?.setAttribute('stroke-width', '.75');
   doc.querySelector('.transition')?.setAttribute('stroke-width', '.75');
   doc.querySelectorAll('path').forEach(path => path.setAttribute('vector-effect', 'non-scaling-stroke'));
   doc.querySelector('.visible')?.setAttribute('stroke-width', '1.5');
