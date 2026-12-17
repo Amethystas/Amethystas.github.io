@@ -54,11 +54,11 @@ def check_features():
 def check_marks(page, count, webgl):
     marks = page.locator("#lines .cut-mark")
     assert marks.count() == 1 and marks.get_attribute("d").count("M") == count
-    widths = page.evaluate("""() => ['.cut-mark', '.visible', '.axis'].map(selector =>
+    widths = page.evaluate("""() => ['.cut-mark', '.visible'].map(selector =>
         parseFloat(getComputedStyle(document.querySelector('#lines ' + selector)).strokeWidth))""")
-    assert widths[0] > widths[1] > widths[2]
+    assert widths[0] > widths[1]
     if webgl:
-        assert widths == [2, 1.5, 1]
+        assert widths == [2, 1.5]
         assert marks.evaluate("e => getComputedStyle(e).vectorEffect") == "non-scaling-stroke"
 
 
@@ -138,7 +138,7 @@ def check_examples(page, url, webgl=True):
             for key in ["top", "A"]:
                 page.click(f'button[data-view="{key}"]')
                 page.wait_for_selector("#lines .hidden", state="attached")
-                assert page.locator("#lines .axis").count() == 1
+                assert page.locator("#lines .axis, #lines .center").count() == 0
                 assert page.locator("#lines .hatch").count() == 0
                 assert page.locator("#view-heading").text_content() == ("A" if key == "A" else "")
                 if key == "top":
@@ -149,7 +149,7 @@ def check_examples(page, url, webgl=True):
             view.click()
             page.wait_for_selector("#lines .hatch", state="attached")
             assert view.get_attribute("aria-pressed") == "true"
-            assert page.locator("#lines .axis").count() == 1
+            assert page.locator("#lines .axis, #lines .center").count() == 0
             if key == "front-half":
                 check_marks(page, 2, webgl)
             texts = page.locator("#lines text")

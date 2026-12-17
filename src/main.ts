@@ -200,7 +200,7 @@ function configureButtons(entry: ModelEntry) {
     const button = document.createElement('button');
     button.type = 'button';
     button.dataset.view = key;
-    const label = view.label ?? labels.get(key) ?? key;
+    const label = (view.label ?? labels.get(key) ?? key).replace(/\s*[（(][^（）()]*[）)]/g, '').trim();
     // Only engineering designations use the supplied lettering font.
     for (const part of label.split(/([A-Z]+(?:-[A-Z]+)*)/)) {
       if (!part) continue;
@@ -254,6 +254,7 @@ function showLines() {
   const drawing = drawings.get(currentView);
   if (!drawing) return;
   const doc = drawing.svg.cloneNode(true) as Document;
+  doc.querySelectorAll('.axis, .center').forEach(node => node.remove());
   if (!hasWebGL) {
     // The exam SVGs share a model coordinate system. Don't fit each
     // individual silhouette to the viewport when switching projections.
@@ -272,11 +273,9 @@ function showLines() {
   const x = p[0].reduce((sum, value, i) => sum + value * focus[i], 0);
   const y = p[1].reduce((sum, value, i) => sum + value * focus[i], 0);
   const view = selected.views[currentView];
-  if (!view.glb) doc.querySelectorAll('.center, rect').forEach(node => node.remove());
+  if (!view.glb) doc.querySelectorAll('rect').forEach(node => node.remove());
   doc.querySelector('.hatch')?.setAttribute('stroke-width', '.95');
-  const axis = doc.querySelector('.axis');
-  axis?.setAttribute('stroke-width', '1');
-  axis?.setAttribute('stroke-dasharray', '18 4 3 4');
+  doc.querySelector('.transition')?.setAttribute('stroke-width', '.75');
   doc.querySelectorAll('path').forEach(path => path.setAttribute('vector-effect', 'non-scaling-stroke'));
   doc.querySelector('.visible')?.setAttribute('stroke-width', '1.5');
   doc.querySelectorAll('.cut-mark').forEach(mark => mark.setAttribute('stroke-width', '2'));
